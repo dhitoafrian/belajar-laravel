@@ -5,20 +5,17 @@
             <div class="skill-box">
                 <h4>⚡ Yang Sudah Bisa</h4>
                 <ul>
-                    <li>HTML & CSS & JS</li>
-                    <li>JavaScript Dom</li>
-                    <li>Php Dasar</li>
-                    <li>Prompt Enginering</li>
-                    <li>Manejement Emosional</li>
+                    @foreach ($skills_sudah as $skill )
+                        <li>{{ $skill }}</li>
+                    @endforeach
                 </ul>
             </div>
             <div class="skill-box">
                 <h4>📖 Sedang Belajar</h4>
                 <ul>
-                    <li>JavaScript Advanced</li>
-                    <li>Tailwind</li>
-                    <li>Laravel</li>
-                    <li>React</li>
+                    @foreach($skills_belajar as $skill)
+                        <li>{{ $skill }}</li>
+                    @endforeach
                 </ul>
             </div>
         </div>

@@ -12,18 +12,6 @@
         @yield('main-content')
     </div>
 
-    <script>
-        // Kalau mau, bisa pindahin JS sini juga
-        function showTab(tabName) {
-            document.querySelectorAll('.tab-content').forEach(content => {
-                content.classList.remove('active');
-            });
-            document.querySelectorAll('.tab-btn').forEach(btn => {
-                btn.classList.remove('active');
-            });
-            document.getElementById(tabName).classList.add('active');
-            event.target.classList.add('active');
-        }
-    </script>
+    <script src="src/script.js"></script>
 </body>
 </html>

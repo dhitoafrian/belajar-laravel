@@ -14,4 +14,4 @@ Route::post('/', function () {
 
 Route::get('/profile', [ProfileController::class, 'index'])->name("profil");
 
-Route::get('/biodata', [BiodataController::class, 'index'])->name("about");
+Route::get('/biodata', [BiodataController::class, 'index'])->name("portofolio");

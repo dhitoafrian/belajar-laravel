@@ -3,16 +3,16 @@
         <h2>Hobi</h2>
         <div class="content-card">
             <h4>💻 Coding</h4>
-            <p>Senang belajar bahasa pemrograman dan bikin project kecil.</p>
+            <p>{{ $hobby['coding'] }}
+            </p>
         </div>
         <div class="content-card">
             <h4>📚 Belajar</h4>
-            <p>Saya menyukai belajar dengan arah yang jelas, karena dengan belajar membuat diriku berpikir lebih dalam.</p>
+            <p>{{ $hobby['belajar'] }}</p>
         </div>
         <div class="content-card">
             <h4>💪 Olahraga</h4>
-            <p>Olahraga angkat beban 5x seminggu, karena olahraga membuat saya jauh lebih bugar dan sehat.</p>
+            <p>{{ $hobby['olahraga'] }}</p>
         </div>
     </div>
 </div>
-    

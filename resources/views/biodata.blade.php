@@ -13,5 +13,7 @@
         @include('partials.tab-biodata')
         @include('partials.tab-hobi')
         @include('partials.tab-skills')
+        @include('partials.tab-portofolio')
+        @include('partials.modal')
     </div>
 @endsection
