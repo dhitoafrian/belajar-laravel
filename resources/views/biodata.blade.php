@@ -1,3 +1,4 @@
+<!-- resources/views/biodata.blade.php -->
 @extends('layouts.app')
 
 @section('title', 'Portfolio - Dhito Afrian')
@@ -14,6 +15,7 @@
         @include('partials.tab-hobi')
         @include('partials.tab-skills')
         @include('partials.tab-portofolio')
+        @include('partials.tab-posts') 
         @include('partials.modal')
     </div>
 @endsection

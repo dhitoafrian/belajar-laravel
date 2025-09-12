@@ -1,12 +1,22 @@
+// src/script.js
 function showTab(tabName) {
-    document.querySelectorAll(".tab-content").forEach((content) => {
-        content.classList.remove("active");
+    // Hide all tabs
+    const tabs = document.querySelectorAll('.tab-content');
+    tabs.forEach(tab => {
+        tab.style.display = 'none';
     });
-    document.querySelectorAll(".tab-btn").forEach((btn) => {
-        btn.classList.remove("active");
+
+    // Remove active class from all buttons
+    const buttons = document.querySelectorAll('.tab-btn');
+    buttons.forEach(btn => {
+        btn.classList.remove('active');
     });
-    document.getElementById(tabName).classList.add("active");
-    event.target.classList.add("active");
+
+    // Show selected tab
+    document.getElementById(tabName).style.display = 'block';
+
+    // Add active class to clicked button
+    event.target.classList.add('active');
 }
 
 // Portfolio focus effect

@@ -1,17 +1,19 @@
 <?php
 
-use App\Http\Controllers\BiodataController;
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\ProfileController;
 
+use App\Http\Controllers\Admin\PostController as AdminPostController;
+use App\Http\Controllers\BiodataController;
+
+// Routes untuk halaman public
 Route::get('/', function () {
-    return view('welcome');
-})->name('home');
-
-Route::post('/', function () {
     return view('welcome');
 });
 
-Route::get('/profile', [ProfileController::class, 'index'])->name("profil");
-
 Route::get('/biodata', [BiodataController::class, 'index'])->name("portofolio");
+
+// Admin Routes
+Route::prefix('admin')->name('admin.')->group(function () {
+    Route::resource('posts', AdminPostController::class);
+});
+    
